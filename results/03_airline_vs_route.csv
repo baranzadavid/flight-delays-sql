@@ -1,0 +1,12 @@
+airline,flights,avg_arrival_delay,vs_similar_flights,rank_raw,rank_adjusted
+Delta Air Lines Inc.,47114,1.7,-2.6,2,1
+American Airlines Inc.,31945,0.4,-0.8,1,2
+US Airways Inc.,19767,2.1,-0.7,4,3
+Endeavor Air Inc.,16693,7.3,-0.6,6,4
+United Air Lines Inc.,56872,3.5,-0.2,5,5
+Southwest Airlines Co.,11840,9.9,0.4,8,6
+Virgin America,5097,1.8,0.6,3,7
+ExpressJet Airlines Inc.,48240,16.0,0.7,10,8
+JetBlue Airways,53645,9.4,1.5,7,9
+Envoy Air,24994,10.8,1.7,9,10
+AirTran Airways Corporation,3153,20.3,5.6,11,11
